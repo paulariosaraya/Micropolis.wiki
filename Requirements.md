@@ -13,7 +13,7 @@
 
 **Iteration:** 2
 
-**Type:** -
+**Type:** Functional
 
 **User type:** Private user
 
@@ -33,7 +33,7 @@
 
 **Iteration:** 2
 
-**Type:** -
+**Type:** Functional
 
 **User type:** Private user
 
@@ -53,6 +53,6 @@
 
 **Iteration:** 2
 
-**Type:** -
+**Type:** Functional
 
 **User type:** Private user
