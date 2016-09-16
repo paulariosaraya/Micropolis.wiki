@@ -7,11 +7,11 @@
 
 **Stability:** Non-negotiable
 
-**Update date:** 26/08/2016
+**Update date:** 16/09/2016
 
-**Meets:** No
+**Meets:** Yes
 
-**Iteration:** 1
+**Iteration:** 2
 
 **Type:** -
 
@@ -27,11 +27,11 @@
 
 **Stability:** Non-negotiable
 
-**Update date:** 26/08/2016
+**Update date:** 16/09/2016
 
-**Meets:** No
+**Meets:** Yes
 
-**Iteration:** 1
+**Iteration:** 2
 
 **Type:** -
 
@@ -47,11 +47,11 @@
 
 **Stability:** Non-negotiable
 
-**Update date:** 26/08/2016
+**Update date:** 16/09/2016
 
-**Meets:** No
+**Meets:** Yes
 
-**Iteration:** 1
+**Iteration:** 2
 
 **Type:** -
 
